@@ -1,0 +1,42 @@
+# Dependencias y builds
+node_modules/
+dist/
+build/
+.gradle/
+.kotlin/
+.pio/
+.dart_tool/
+.idea/
+*.log
+
+# Binarios grandes y pruebas temporales
+*.apk
+*.bin
+*.elf
+*.map
+*.exe
+*.rar
+*.zip
+auto_app/
+app_movil/
+bridge/
+telemetria_app.py
+bridge.py
+fast_bridge.py
+
+# Android build outputs
+android/build/
+android/app/build/
+android/local.properties
+app/android/build/
+app/android/app/build/
+app/android/.gradle/
+app/android/.kotlin/
+app/android/local.properties
+app/android/capacitor-cordova-android-plugins/build/
+
+# Entorno y secretos
+.env
+.env.local
+*.jks
+*.keystore
